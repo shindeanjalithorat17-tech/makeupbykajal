@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makeup by Kajal | Professional MUA & Hairstylist</title>
+  <meta name="description" content="Makeup by Kajal – Professional Makeup Artist & Hairstylist working globally. Specialising in bridal, party, editorial & airbrush makeup. Book now via WhatsApp." />
+  <meta name="keywords" content="makeup artist, hairstylist, bridal makeup, professional MUA, Kajal, makeup by kajal, global makeup artist" />
+  <meta property="og:title" content="Makeup by Kajal | Professional MUA & Hairstylist" />
+  <meta property="og:description" content="Professional Makeup Artist & Hairstylist working globally. Book your glam today!" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <div class="logo-emblem">
+          <svg viewBox="0 0 60 60" width="46" height="46">
+            <circle cx="30" cy="30" r="28" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+            <circle cx="30" cy="30" r="23" fill="none" stroke="#c9a84c" stroke-width="0.5"/>
+            <!-- Silhouette of face -->
+            <path d="M30 14 C22 14 18 20 18 26 C18 32 20 36 24 39 L24 42 C24 44 26 46 30 46 C34 46 36 44 36 42 L36 39 C40 36 42 32 42 26 C42 20 38 14 30 14Z" fill="#c9a84c" opacity="0.9"/>
+            <path d="M25 38 Q30 42 35 38 L35 44 Q30 47 25 44Z" fill="#1a1008"/>
+          </svg>
+        </div>
+        <div class="logo-text-block">
+          <span class="logo-mbk">M.B.K</span>
+          <span class="logo-full">MAKEUP BY KAJAL</span>
+        </div>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'd%20like%20to%20book%20a%20makeup%20appointment." 
+             class="nav-book-btn" target="_blank" rel="noopener" id="nav-book-btn">
+            Book Now
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO SECTION ═══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="hero_banner.png" alt="Luxury makeup background" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Professional Makeup Artist & Hairstylist</span>
+        <span class="badge-dot"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-light">The Art of</span>
+        <span class="hero-title-gold">Makeup by Kajal</span>
+      </h1>
+      <p class="hero-subtitle">Transforming beauty into breathtaking art — globally.</p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="2788">0</span>
+          <span class="stat-label">Followers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="237">0</span>
+          <span class="stat-label">Posts</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">Global</span>
+          <span class="stat-label">Reach</span>
+        </div>
+      </div>
+      <div class="hero-cta-group">
+        <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'd%20like%20to%20book%20a%20makeup%20appointment." 
+           class="btn-primary" target="_blank" rel="noopener" id="hero-whatsapp-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Book via WhatsApp
+        </a>
+        <a href="#portfolio" class="btn-secondary" id="hero-portfolio-btn">View Portfolio</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FLOATING WHATSAPP ═══════════════ -->
+  <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'd%20like%20to%20know%20more%20about%20your%20services." 
+     class="whatsapp-float" target="_blank" rel="noopener" id="whatsapp-float" title="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="whatsapp-pulse"></span>
+  </a>
+
+  <!-- ═══════════════ MARQUEE STRIP ═══════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>✦ Bridal Makeup</span>
+      <span>✦ Hairstyling</span>
+      <span>✦ Party Glam</span>
+      <span>✦ Editorial Looks</span>
+      <span>✦ Airbrush Makeup</span>
+      <span>✦ Global Artist</span>
+      <span>✦ Bridal Makeup</span>
+      <span>✦ Hairstyling</span>
+      <span>✦ Party Glam</span>
+      <span>✦ Editorial Looks</span>
+      <span>✦ Airbrush Makeup</span>
+      <span>✦ Global Artist</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════ ABOUT SECTION ═══════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-col">
+          <div class="about-img-wrapper">
+            <img src="bridal_makeup.png" alt="Kajal – Professional Makeup Artist" class="about-img" loading="lazy"/>
+            <div class="about-img-badge">
+              <div class="badge-icon">✦</div>
+              <div class="badge-content">
+                <span class="badge-num">5+</span>
+                <span class="badge-text">Years of Expertise</span>
+              </div>
+            </div>
+            <div class="about-gold-frame"></div>
+          </div>
+        </div>
+
+        <div class="about-text-col">
+          <div class="section-label">About the Artist</div>
+          <h2 class="section-title">Kajal — <em>Where Art Meets Beauty</em></h2>
+          <div class="gold-divider"></div>
+          <p class="about-desc">
+            Hi, I'm <strong>Kajal</strong> — a passionate professional Makeup Artist and Hairstylist 
+            with a love for creating transformative beauty experiences. My journey began with a simple 
+            belief: every face is a canvas, and every client deserves to feel absolutely extraordinary.
+          </p>
+          <p class="about-desc">
+            From intimate bridal ceremonies to high-fashion editorial shoots, I bring precision, 
+            creativity, and heart to every look. I work <strong>globally</strong>, bringing my artistry 
+            to clients wherever they are in the world.
+          </p>
+          <div class="about-pills">
+            <span class="pill">🌍 Works Globally</span>
+            <span class="pill">💄 Makeup Artist</span>
+            <span class="pill">✂️ Hairstylist</span>
+            <span class="pill">📸 237 Posts</span>
+          </div>
+          <div class="about-cta-row">
+            <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'd%20like%20to%20book%20an%20appointment." 
+               class="btn-primary" target="_blank" rel="noopener" id="about-book-btn">
+              Book an Appointment
+            </a>
+            <a href="https://www.instagram.com/makeup.by.kajal/" class="btn-outline" target="_blank" rel="noopener" id="about-insta-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              Follow on Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SERVICES ═══════════════ -->
+  <section class="services" id="services">
+    <div class="services-bg-decor"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">What I Offer</div>
+        <h2 class="section-title">My <em>Services</em></h2>
+        <div class="gold-divider centered"></div>
+        <p class="section-subtitle">Every service is tailored to you — your vision, your style, your moment.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card" id="service-bridal">
+          <div class="service-icon-wrap">
+            <div class="service-icon">💍</div>
+          </div>
+          <h3 class="service-title">Bridal Makeup</h3>
+          <p class="service-desc">Your wedding day deserves perfection. From traditional to contemporary, I craft bridal looks that are timeless and absolutely stunning.</p>
+          <ul class="service-list">
+            <li>Pre-bridal consultation</li>
+            <li>Trial session available</li>
+            <li>Traditional & fusion styles</li>
+            <li>Long-lasting formulas</li>
+          </ul>
+          <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'm%20interested%20in%20Bridal%20Makeup." class="service-cta" target="_blank" rel="noopener">Enquire Now →</a>
+        </div>
+
+        <div class="service-card featured" id="service-party">
+          <div class="featured-tag">Most Popular</div>
+          <div class="service-icon-wrap">
+            <div class="service-icon">✨</div>
+          </div>
+          <h3 class="service-title">Party Glam</h3>
+          <p class="service-desc">Show up and stand out. Party-ready glamour with bold eyes, flawless skin, and looks that command every room you walk into.</p>
+          <ul class="service-list">
+            <li>Smoky & glitter eyes</li>
+            <li>Contouring & highlighting</li>
+            <li>Bold lip styles</li>
+            <li>Photogenic finish</li>
+          </ul>
+          <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'm%20interested%20in%20Party%20Glam%20Makeup." class="service-cta" target="_blank" rel="noopener">Enquire Now →</a>
+        </div>
+
+        <div class="service-card" id="service-editorial">
+          <div class="service-icon-wrap">
+            <div class="service-icon">📸</div>
+          </div>
+          <h3 class="service-title">Editorial & Shoots</h3>
+          <p class="service-desc">For magazine-ready looks, fashion shoots, and creative campaigns. Avant-garde artistry that photographs beautifully.</p>
+          <ul class="service-list">
+            <li>Fashion & editorial styles</li>
+            <li>Creative concept makeup</li>
+            <li>HD & camera-ready finish</li>
+            <li>Collaborative creativity</li>
+          </ul>
+          <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'm%20interested%20in%20Editorial%20Makeup." class="service-cta" target="_blank" rel="noopener">Enquire Now →</a>
+        </div>
+
+        <div class="service-card" id="service-airbrush">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🎨</div>
+          </div>
+          <h3 class="service-title">Airbrush Makeup</h3>
+          <p class="service-desc">Flawless, feather-light coverage that lasts all day. Perfect for events, weddings and photography where flawless skin matters.</p>
+          <ul class="service-list">
+            <li>Ultra-light finish</li>
+            <li>Sweat & transfer resistant</li>
+            <li>Natural to full coverage</li>
+            <li>Skin-friendly formula</li>
+          </ul>
+          <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'm%20interested%20in%20Airbrush%20Makeup." class="service-cta" target="_blank" rel="noopener">Enquire Now →</a>
+        </div>
+
+        <div class="service-card" id="service-hair">
+          <div class="service-icon-wrap">
+            <div class="service-icon">✂️</div>
+          </div>
+          <h3 class="service-title">Hairstyling</h3>
+          <p class="service-desc">From intricate bridal updos to glamorous curls and sleek blowouts — professional hairstyling that completes your look.</p>
+          <ul class="service-list">
+            <li>Bridal updos & braids</li>
+            <li>Curls & waves styling</li>
+            <li>Hair accessories setup</li>
+            <li>Extensions & pinning</li>
+          </ul>
+          <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'm%20interested%20in%20Hairstyling." class="service-cta" target="_blank" rel="noopener">Enquire Now →</a>
+        </div>
+
+        <div class="service-card" id="service-global">
+          <div class="service-icon-wrap">
+            <div class="service-icon">🌍</div>
+          </div>
+          <h3 class="service-title">Destination & Travel</h3>
+          <p class="service-desc">I travel to you — anywhere in the world. Destination weddings, international shoots, and events across the globe.</p>
+          <ul class="service-list">
+            <li>On-location service</li>
+            <li>Destination weddings</li>
+            <li>International bookings</li>
+            <li>Full travel arrangements</li>
+          </ul>
+          <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'm%20interested%20in%20Destination%20Booking." class="service-cta" target="_blank" rel="noopener">Enquire Now →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PORTFOLIO ═══════════════ -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">My Work</div>
+        <h2 class="section-title">The <em>Portfolio</em></h2>
+        <div class="gold-divider centered"></div>
+        <p class="section-subtitle">A glimpse into my world of beauty and transformation.</p>
+      </div>
+
+      <div class="portfolio-filter" id="portfolio-filter">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="bridal" id="filter-bridal">Bridal</button>
+        <button class="filter-btn" data-filter="glam" id="filter-glam">Glam</button>
+        <button class="filter-btn" data-filter="editorial" id="filter-editorial">Editorial</button>
+        <button class="filter-btn" data-filter="hair" id="filter-hair">Hair</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid">
+        <div class="portfolio-item" data-cat="bridal" id="port-1">
+          <img src="bridal_makeup.png" alt="Bridal Makeup Look" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="port-tag">Bridal Makeup</span>
+            <p class="port-desc">Traditional Indian Bridal Look</p>
+          </div>
+        </div>
+        <div class="portfolio-item large" data-cat="glam" id="port-2">
+          <img src="party_glam.png" alt="Party Glam Makeup" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="port-tag">Party Glam</span>
+            <p class="port-desc">Smoky Eyes & Bold Lips</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-cat="editorial" id="port-3">
+          <img src="editorial.png" alt="Editorial Makeup" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="port-tag">Editorial</span>
+            <p class="port-desc">High-Fashion Creative Look</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-cat="glam" id="port-4">
+          <img src="airbrush.png" alt="Airbrush Makeup" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="port-tag">Airbrush</span>
+            <p class="port-desc">Natural Glam Airbrush</p>
+          </div>
+        </div>
+        <div class="portfolio-item large" data-cat="hair" id="port-5">
+          <img src="hairstyle.png" alt="Bridal Hairstyle" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="port-tag">Hairstyling</span>
+            <p class="port-desc">Bridal Floral Updo</p>
+          </div>
+        </div>
+        <div class="portfolio-item" data-cat="bridal" id="port-6">
+          <img src="bridal_makeup.png" alt="Bridal Look 2" loading="lazy" />
+          <div class="portfolio-overlay">
+            <span class="port-tag">Bridal</span>
+            <p class="port-desc">Fusion Bridal Elegance</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-cta">
+        <a href="https://www.instagram.com/makeup.by.kajal/" class="btn-outline" target="_blank" rel="noopener" id="port-insta-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          See More on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Client Love</div>
+        <h2 class="section-title">What They <em>Say</em></h2>
+        <div class="gold-divider centered"></div>
+      </div>
+
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonial-track" id="testimonial-track">
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Kajal made me look absolutely stunning on my wedding day! She understood exactly what I wanted and executed it flawlessly. Everyone at the wedding kept complimenting my look. Highly recommended!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">P</div>
+              <div class="author-info">
+                <span class="author-name">Priya Sharma</span>
+                <span class="author-role">Bridal Client, Mumbai</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"I booked Kajal for my pre-wedding shoot and she was phenomenal! The airbrush makeup was so light yet so perfect for photos. She's talented, professional, and so sweet to work with."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div class="author-info">
+                <span class="author-name">Anisha Mehta</span>
+                <span class="author-role">Pre-Wedding Shoot, Delhi</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Kajal did my makeup for a big corporate event and I've never felt more confident. The contouring and highlight were on point. She's truly an artist who knows what she's doing!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">R</div>
+              <div class="author-info">
+                <span class="author-name">Roshni Kapoor</span>
+                <span class="author-role">Party Makeup, Bangalore</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"From my hair to my makeup, Kajal handled everything with such grace and expertise. The bridal updo she created was perfect. She traveled to our venue without any hassle. 10/10!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div class="author-info">
+                <span class="author-name">Sanya Verma</span>
+                <span class="author-role">Bridal Makeup & Hair, Pune</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn" id="prev-btn" aria-label="Previous">‹</button>
+          <div class="slider-dots" id="slider-dots"></div>
+          <button class="slider-btn" id="next-btn" aria-label="Next">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CTA BANNER ═══════════════ -->
+  <section class="cta-banner">
+    <div class="cta-banner-bg"></div>
+    <div class="container">
+      <div class="cta-banner-content">
+        <h2 class="cta-title">Ready for Your <em>Transformation?</em></h2>
+        <p class="cta-subtitle">Let's create something beautiful together. DM or WhatsApp to book your session!</p>
+        <div class="cta-btn-row">
+          <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'd%20like%20to%20book%20a%20makeup%20session." 
+             class="btn-primary large" target="_blank" rel="noopener" id="cta-book-btn">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Book on WhatsApp
+          </a>
+          <a href="https://www.instagram.com/makeup.by.kajal/" class="btn-white" target="_blank" rel="noopener" id="cta-insta-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            View on Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">Book Your <em>Session</em></h2>
+        <div class="gold-divider centered"></div>
+        <p class="section-subtitle">Ready to look and feel your absolute best? Reach out today!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card" id="contact-whatsapp">
+            <div class="contact-icon whatsapp-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">WhatsApp & Calls</span>
+              <a href="https://wa.me/919320424990" class="contact-value" target="_blank" rel="noopener">+91 93204 24990</a>
+            </div>
+          </div>
+
+          <div class="contact-card" id="contact-instagram">
+            <div class="contact-icon insta-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">Instagram</span>
+              <a href="https://www.instagram.com/makeup.by.kajal/" class="contact-value" target="_blank" rel="noopener">@makeup.by.kajal</a>
+            </div>
+          </div>
+
+          <div class="contact-card" id="contact-youtube">
+            <div class="contact-icon yt-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </div>
+            <div class="contact-details">
+              <span class="contact-label">YouTube Channel</span>
+              <a href="https://youtube.com/channel/UCuM99S_9DTjJjSyEehWHJSg" class="contact-value" target="_blank" rel="noopener">Makeup by Kajal</a>
+            </div>
+          </div>
+
+          <div class="contact-card availability" id="contact-availability">
+            <div class="contact-icon avail-icon">🌍</div>
+            <div class="contact-details">
+              <span class="contact-label">Availability</span>
+              <span class="contact-value">Worldwide — DM to book!</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-col">
+          <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <h3 class="form-title">Send a Quick Message</h3>
+            <div class="form-group">
+              <input type="text" id="form-name" name="name" placeholder="Your Full Name" required />
+              <label for="form-name">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="form-phone" name="phone" placeholder="Your Phone Number" required />
+              <label for="form-phone">Phone Number</label>
+            </div>
+            <div class="form-group">
+              <select id="form-service" name="service" required>
+                <option value="" disabled selected>Select a Service</option>
+                <option value="Bridal Makeup">Bridal Makeup</option>
+                <option value="Party Glam">Party Glam</option>
+                <option value="Editorial Makeup">Editorial Makeup</option>
+                <option value="Airbrush Makeup">Airbrush Makeup</option>
+                <option value="Hairstyling">Hairstyling</option>
+                <option value="Destination Booking">Destination Booking</option>
+                <option value="Other">Other</option>
+              </select>
+              <label for="form-service">Service Required</label>
+            </div>
+            <div class="form-group">
+              <input type="date" id="form-date" name="date" />
+              <label for="form-date">Preferred Date</label>
+            </div>
+            <div class="form-group">
+              <textarea id="form-msg" name="message" placeholder="Tell me more about your occasion..." rows="4"></textarea>
+              <label for="form-msg">Your Message</label>
+            </div>
+            <button type="submit" class="btn-primary full-width" id="form-submit-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Send via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <svg viewBox="0 0 60 60" width="50" height="50">
+                <circle cx="30" cy="30" r="28" fill="none" stroke="#c9a84c" stroke-width="1.5"/>
+                <path d="M30 14 C22 14 18 20 18 26 C18 32 20 36 24 39 L24 42 C24 44 26 46 30 46 C34 46 36 44 36 42 L36 39 C40 36 42 32 42 26 C42 20 38 14 30 14Z" fill="#c9a84c" opacity="0.9"/>
+                <path d="M25 38 Q30 42 35 38 L35 44 Q30 47 25 44Z" fill="#0d0d0d"/>
+              </svg>
+              <div>
+                <span class="footer-mbk">M.B.K</span>
+                <span class="footer-brand-name">MAKEUP BY KAJAL</span>
+              </div>
+            </div>
+            <p class="footer-tagline">Makeup is my passion. Every face is my canvas. Every look is a masterpiece.</p>
+            <div class="footer-socials">
+              <a href="https://www.instagram.com/makeup.by.kajal/" class="social-link insta" target="_blank" rel="noopener" id="footer-insta" title="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="https://wa.me/919320424990" class="social-link wa" target="_blank" rel="noopener" id="footer-wa" title="WhatsApp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              </a>
+              <a href="https://youtube.com/channel/UCuM99S_9DTjJjSyEehWHJSg" class="social-link yt" target="_blank" rel="noopener" id="footer-yt" title="YouTube">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Kajal</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li><a href="#contact">Book Now</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Services</h4>
+            <ul class="footer-links">
+              <li><a href="#services">Bridal Makeup</a></li>
+              <li><a href="#services">Party Glam</a></li>
+              <li><a href="#services">Editorial Shoots</a></li>
+              <li><a href="#services">Airbrush Makeup</a></li>
+              <li><a href="#services">Hairstyling</a></li>
+              <li><a href="#services">Destination Bookings</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact-col">
+            <h4 class="footer-col-title">Contact</h4>
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">📱</span>
+              <a href="https://wa.me/919320424990" target="_blank" rel="noopener">+91 93204 24990</a>
+            </div>
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">📸</span>
+              <a href="https://www.instagram.com/makeup.by.kajal/" target="_blank" rel="noopener">@makeup.by.kajal</a>
+            </div>
+            <div class="footer-contact-item">
+              <span class="footer-contact-icon">🌍</span>
+              <span>Working Globally</span>
+            </div>
+            <a href="https://wa.me/919320424990?text=Hi%20Kajal!%20I'd%20like%20to%20book%20an%20appointment." 
+               class="btn-primary footer-btn" target="_blank" rel="noopener" id="footer-book-btn">
+              Book Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Makeup by Kajal. All rights reserved. Made with ❤️ for beauty.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
